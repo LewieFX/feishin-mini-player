@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm dev)",
+      "Bash(pnpm install)",
+      "Bash(node --version)",
+      "Bash(nvm list)",
+      "Bash(nvm.exe list)",
+      "Bash(\"e:/Projects/Feishinn Mini Player/feishin-1.6.0/node_modules/electron/dist/electron.exe\" --version)",
+      "Bash(node -e \"const { execSync } = require\\(''child_process''\\); console.log\\(execSync\\(''node_modules/electron/dist/electron.exe --version''\\).toString\\(\\)\\)\")",
+      "Bash(grep -r \"electron-toolkit/utils\\\\|electron-toolkit\\\\\\\\utils\" \"e:/Projects/Feishinn Mini Player/feishin-1.6.0/node_modules/@electron-toolkit/preload/dist/\")",
+      "Bash(node_modules/electron/dist/electron.exe --version)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(\"./node_modules/electron/dist/electron.exe\" _test-electron.js)",
+      "Read(//e/Projects/Feishinn Mini Player/feishin-1.6.0 cat out/main/**)",
+      "Bash(dir \"e:/Projects/Feishinn Mini Player/feishin-1.6.0/node_modules/electron/\")",
+      "Bash(node scripts/patch-electron-toolkit.js)",
+      "Bash(grep -n \"require$$0\" \"e:/Projects/Feishinn Mini Player/feishin-1.6.0/out/main/index.js\")",
+      "Bash(echo \"ELECTRON_RUN_AS_NODE=$ELECTRON_RUN_AS_NODE\")",
+      "Bash(node -e \":*)",
+      "Bash(\"./node_modules/electron/dist/electron.exe\" --version)",
+      "Bash(env)",
+      "Bash(unset ELECTRON_RUN_AS_NODE)",
+      "Bash(echo \"cleared: ELECTRON_RUN_AS_NODE=$ELECTRON_RUN_AS_NODE\")",
+      "Bash(timeout 30 npx electron-vite build --mode renderer)",
+      "Bash(timeout 60 npx electron-vite build)",
+      "Bash(timeout 90 npx electron-vite build)",
+      "Bash(pnpm package:win)"
+    ],
+    "additionalDirectories": [
+      "e:\\Projects",
+      "e:\\Projects\\Feishinn Mini Player\\feishin-1.6.0"
+    ]
+  }
+}
